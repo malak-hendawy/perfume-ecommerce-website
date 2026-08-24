@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20Website-C06C7A?style=for-the-badge)](https://web-project-production-7862.up.railway.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Noir%20Perfume-C06C7A?style=for-the-badge&logo=railway&logoColor=white)](https://web-project-production-7862.up.railway.app/)
 
 </div>
 
@@ -25,6 +25,20 @@
 The platform provides a complete online shopping experience with product browsing, filtering, favorites, shopping cart functionality, reviews, checkout, user authentication, and administrative product and order management.
 
 The application was built using a structured **MVC architecture** with **Node.js, Express.js, MongoDB, and EJS**.
+
+---
+
+## 🌐 Live Application
+
+<div align="center">
+
+### 🛍️ Try Noir Perfume Online
+
+[![Open Website](https://img.shields.io/badge/Open%20Live%20Website-Noir%20Perfume-C06C7A?style=for-the-badge&logo=railway&logoColor=white)](https://web-project-production-7862.up.railway.app/)
+
+**https://web-project-production-7862.up.railway.app/**
+
+</div>
 
 ---
 
@@ -106,10 +120,11 @@ The website follows a minimal luxury visual identity designed around a modern fr
 - Checkout process
 - Order creation
 - Responsive interface
+- English and Arabic support
 
 ---
 
-## 🛍️ Product Management
+## 🛍️ Product Experience
 
 Users can:
 
@@ -122,6 +137,7 @@ Users can:
 - Add products to cart
 - Add products to favorites
 - View related products
+- Submit reviews
 
 ---
 
@@ -189,7 +205,7 @@ This structure separates the application's data, business logic, routes, and use
 
 **MongoDB** is used as the application's database for storing and managing platform data.
 
-The database supports information related to areas such as:
+The database supports information related to:
 
 - Users
 - Products
@@ -203,7 +219,7 @@ MongoDB is integrated with the Node.js backend to support dynamic application fu
 
 # 🔄 CRUD Operations
 
-The system implements full CRUD functionality.
+The application implements CRUD functionality across major areas of the platform.
 
 ### Create
 
@@ -218,17 +234,19 @@ The system implements full CRUD functionality.
 - Product details
 - User information
 - Orders
+- Reviews
 
 ### Update
 
 - Product information
 - User-related information
 - Administrative data
+- Orders
 
 ### Delete
 
 - Products
-- Administrative records where applicable
+- Reviews or administrative records where applicable
 
 ---
 
@@ -282,45 +300,49 @@ Responsive design techniques were applied throughout the application.
 
 # 🌐 Deployment & HTTPS
 
-The application was deployed online and configured with secure **HTTPS communication**.
+The application was deployed online using **Railway** and configured for secure HTTPS communication.
 
-### Live Application
+### 🚀 Live Application
 
-➡️ **[Open Noir Perfume](https://web-project-production-7862.up.railway.app/)**
+➡️ **[Visit Noir Perfume](https://web-project-production-7862.up.railway.app/)**
+
+```text
+https://web-project-production-7862.up.railway.app/
+```
 
 ---
 
 # 🛠️ Technologies Used
 
-### Backend
+## Backend
 
 `Node.js`  
 `Express.js`
 
-### Database
+## Database
 
 `MongoDB`
 
-### Frontend
+## Frontend
 
 `HTML`  
 `CSS`  
 `JavaScript`  
 `EJS`
 
-### APIs & Asynchronous Communication
+## APIs & Asynchronous Communication
 
 `External APIs`  
 `Fetch API`  
 `AJAX`
 
-### Cloud & Deployment
+## Cloud & Deployment
 
 `Cloudinary`  
 `Railway`  
 `HTTPS`
 
-### Architecture
+## Architecture
 
 `MVC`
 
@@ -332,7 +354,7 @@ This project was developed as a **team project** for the Web Application Develop
 
 My main individual contributions included:
 
-### 🛣️ Application Routing
+## 🛣️ Application Routing
 
 I developed and configured application routes, including:
 
@@ -340,14 +362,14 @@ I developed and configured application routes, including:
 - Authentication-related routes
 - External API routes
 
-### 🌐 External API Integration
+## 🌐 External API Integration
 
 I worked on integrating external APIs into the application, including functionality related to:
 
 - Currency conversion
 - External information services
 
-### 🎨 Team Contributions
+## 🎨 Team Contributions
 
 I also contributed with the team to:
 
@@ -407,12 +429,12 @@ Add / Update / Delete Product
      ↓
 Upload Product Image
      ↓
-Database Updated
+MongoDB Updated
 ```
 
 ---
 
-# 📂 Suggested Repository Structure
+# 📂 Repository Structure
 
 ```text
 perfume-ecommerce-website/
@@ -458,6 +480,20 @@ Store these values inside a `.env` file and include `.env` in `.gitignore`.
 
 ---
 
+# 🚫 .gitignore
+
+Use the following `.gitignore` file:
+
+```gitignore
+node_modules/
+.env
+.env.*
+npm-debug.log*
+.DS_Store
+```
+
+---
+
 # 🎓 Academic Context
 
 **Course:** SWE230 — Web Application Development  
@@ -483,6 +519,7 @@ This project strengthened my practical understanding of full-stack web applicati
 - EJS server-side rendering
 - AJAX and Fetch
 - Responsive UI development
+- Localization
 - Deployment
 - HTTPS configuration
 - Team-based software development
@@ -493,6 +530,8 @@ This project strengthened my practical understanding of full-stack web applicati
 
 ### 🖤 Discover • Build • Develop
 
-**Noir Perfume**
+# Noir Perfume
+
+[![Live Demo](https://img.shields.io/badge/Visit%20Live%20Application-C06C7A?style=for-the-badge&logo=railway&logoColor=white)](https://web-project-production-7862.up.railway.app/)
 
 </div>
