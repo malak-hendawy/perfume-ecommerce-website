@@ -479,31 +479,6 @@ CLOUDINARY_API_SECRET=
 Store these values inside a `.env` file and include `.env` in `.gitignore`.
 
 ---
-
-# 🚫 .gitignore
-
-Use the following `.gitignore` file:
-
-```gitignore
-node_modules/
-.env
-.env.*
-npm-debug.log*
-.DS_Store
-```
-
----
-
-# 🎓 Academic Context
-
-**Course:** SWE230 — Web Application Development  
-**Project:** Online Perfume Store  
-**Institution:** Misr International University  
-**Project Type:** Team Project  
-**Semester:** Spring 2026
-
----
-
 # 📚 What I Gained From This Project
 
 This project strengthened my practical understanding of full-stack web application development and gave me hands-on experience with:
